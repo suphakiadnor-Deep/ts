@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Logic Flow Pro",
+  "description": "เครื่องมือระดับมืออาชีพสำหรับวิเคราะห์ข้อโต้แย้งและระบุตรรกะวิบัติด้วย Gemini AI",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
